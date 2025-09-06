@@ -15,7 +15,7 @@ On the public-facing side, the `[osm_map]` shortcode displays an interactive, re
 ## Getting started
 1. clone the repo and start docker container:
 ```bash
-git clone https://github.com/yourusername/geopindrop-plugin.git
+git clone https://github.com/marcodondo97/WordpressPlugin-GeoPinDrop.git
 cd WordpressPlugin-GeoPinDrop
 docker-compose up -d
 ```
